@@ -1,0 +1,79 @@
+
+<link rel="stylesheet" href="estilos.css">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Formulario Responsivo</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+<form action="/login" method="post">
+  <div class="form-group">
+    <label for="usuario">Nombre:</label>
+    <input type="text" id="usuario" name="usuario" placeholder="Escribe tu nombre completo">
+  </div>
+
+  <div class="form-group">
+    <label for="clave">Contraseña:</label>
+    <input type="password" id="clave" name="clave" required>
+  </div>
+
+  <div class="form-group">
+    <label for="correo">Correo:</label>
+    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com">
+  </div>
+
+  <div class="form-group">
+    <label for="edad">Edad:</label>
+    <input type="number" id="edad" name="edad" min="0" max="120" step="1">
+  </div>
+
+  <div class="form-group">
+    <label for="tel">Teléfono:</label>
+    <input type="tel" name="tel" placeholder="+57 300 000 0000">
+  </div>
+
+  <div class="form-inline">
+    <input type="date" id="nac" name="nac">
+    <input type="time" id="hora" name="hora">
+    <input type="datetime-local" id="cita" name="cita">
+  </div>
+
+  <p>Género</p>
+  <label><input type="radio" name="genero" value="M"> Masculino</label>
+  <label><input type="radio" name="genero" value="F"> Femenino</label>
+
+  <p>Hobbies:</p>
+  <label><input type="checkbox" name="hobby" value="lectura"> Lectura</label>
+  <label><input type="checkbox" name="hobby" value="deporte"> Deporte</label>
+  <label><input type="checkbox" name="hobby" value="musica"> Música</label>
+
+  <div class="form-group">
+    <label for="pais">País:</label>
+    <select id="pais" name="pais">
+      <option value="co" selected>Colombia</option>
+      <option value="mx">México</option>
+      <option value="ar">Argentina</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="msg">Mensaje:</label>
+    <textarea id="msg" name="mensaje" rows="4" placeholder="Escribe tu mensaje"></textarea>
+  </div>
+
+  <div class="form-group">
+    <label for="cv">Hoja de vida (PDF):</label>
+    <input type="file" id="cv" name="cv" accept="application/pdf">
+  </div>
+
+  <div class="form-buttons">
+    <input type="submit" value="Enviar">
+    <input type="reset" value="Limpiar">
+  </div>
+</form>
+
+</body>
+</html>

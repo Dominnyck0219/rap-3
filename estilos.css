@@ -1,0 +1,62 @@
+form {
+  display: block;
+  background: #fff;
+  padding: 25px 20px;
+  border-radius: 12px;
+  max-width: 700px;
+  width: 100%;
+  margin: 0 auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* grupos normales */
+.form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* inputs */
+input, select, textarea {
+  padding: 10px;
+  border: 1px solid #ccd6e0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #f9fbfd;
+}
+
+/* inputs en línea */
+.form-inline {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.form-inline input {
+  flex: 1;
+}
+
+/* botones */
+.form-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+}
+
+input[type="submit"] {
+  background: #4a90e2;
+}
+
+input[type="reset"] {
+  background: #7b8da0;
+}
